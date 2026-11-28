@@ -1,0 +1,16 @@
+# Bí mật
+.env
+*.key
+*.pem
+*.crt
+*.p12
+config.xml
+*.pcap
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+*.log
+
+# Dữ liệu lớn
+dataset/full/
